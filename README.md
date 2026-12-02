@@ -1,6 +1,9 @@
 # PokemonTeamListCreator
 Creates Team List for Pokémon tournaments
 
+Update December 2026:
+- Added Regulation M-D (version 1.3 Champions)
+
 Update November 2026:
 - Reworked from scratch the whole site.
 - Bandwidth performance tweaks. (Very first load may be slow).
