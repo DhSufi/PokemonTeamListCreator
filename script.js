@@ -440,7 +440,7 @@ class PdfGenerator {
             const pholder = {}
 
             pholder["pokemon"] = this.translatorPokes[poke["species"]?.toLowerCase()] ?? "";
-            pholder["nature"] = this.translatorStatsAlignments[poke["nature"]?.toLowerCase()] ?? "";
+            pholder["nature"] = this.translatorStatsAlignments[poke["nature"]?.toLowerCase()] ?? "SEIKAKU_000";
             pholder["ability"] = this.translatorAbilities[poke["ability"]?.toLowerCase()] ?? "";
             pholder["item"] = this.translatorItems[poke["item"]?.toLowerCase()] ?? "";
             pholder["move1"] = this.translatorMoves[poke["moves"][0]?.toLowerCase()] ?? "";
